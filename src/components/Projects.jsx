@@ -60,11 +60,11 @@ const Projects = () => {
 
       {/* Project Details */}
       <div className="p-6 space-y-4">
-        <h3 className="text-xl font-bold text-gray-900 dark:text-white">
+        <h3 className="text-xl font-bold text-gray-900">
           {project.title}
         </h3>
         
-        <p className="text-gray-600 dark:text-gray-400">
+        <p className="text-gray-600">
           {project.description}
         </p>
 
@@ -73,7 +73,7 @@ const Projects = () => {
           {project.techStack.map((tech, index) => (
             <span
               key={index}
-              className="px-3 py-1 text-sm bg-gray-100 dark:bg-gray-100 text-gray-800 dark:text-gray-800 rounded-md font-medium"
+              className="px-3 py-1 text-sm bg-gray-100 text-gray-800 rounded-md font-medium"
             >
               {tech}
             </span>
@@ -82,10 +82,10 @@ const Projects = () => {
 
         {/* Features */}
         {project.features && (
-          <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
+          <ul className="space-y-2 text-sm text-gray-600">
             {project.features.slice(0, 3).map((feature, index) => (
               <li key={index} className="flex items-start gap-2">
-                <span className="text-primary-600 dark:text-primary-400 mt-1">•</span>
+                <span className="text-primary-600 mt-1">•</span>
                 <span>{feature}</span>
               </li>
             ))}
@@ -140,7 +140,7 @@ const Projects = () => {
   );
 
   return (
-    <section id="projects" className="section-container bg-white dark:bg-gray-900">
+    <section id="projects" className="section-container bg-white">
       <div ref={ref}>
         <h2 className="section-title">
           Featured Projects
@@ -160,19 +160,19 @@ const Projects = () => {
           onClick={closeModal}
         >
           <div 
-            className="relative bg-white dark:bg-gray-800 rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6"
+            className="relative bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close Button */}
             <button
               onClick={closeModal}
-              className="absolute top-4 right-4 p-2 bg-gray-100 dark:bg-gray-700 rounded-full hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors"
+              className="absolute top-4 right-4 p-2 bg-gray-100 rounded-full hover:bg-gray-200 transition-colors"
             >
-              <X className="w-6 h-6 text-gray-700 dark:text-gray-300" />
+              <X className="w-6 h-6 text-gray-700" />
             </button>
 
             {/* Modal Content */}
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+            <h3 className="text-2xl font-bold text-gray-900 mb-6">
               {selectedProject.title} - Screenshots
             </h3>
 

@@ -17,50 +17,50 @@ const Skills = () => {
   // Icon mapping with colors
   const iconMap = {
     // Languages
-    "C": { icon: Code2, color: "text-blue-600 dark:text-blue-400", bg: "bg-blue-100 dark:bg-blue-900/30" },
-    "C++": { icon: Cpu, color: "text-purple-600 dark:text-purple-400", bg: "bg-purple-100 dark:bg-purple-900/30" },
-    "Python": { icon: Terminal, color: "text-yellow-600 dark:text-yellow-400", bg: "bg-yellow-100 dark:bg-yellow-900/30" },
-    "Java": { icon: Coffee, color: "text-red-600 dark:text-red-400", bg: "bg-red-100 dark:bg-red-900/30" },
-    "JavaScript": { icon: Sparkles, color: "text-amber-600 dark:text-amber-400", bg: "bg-amber-100 dark:bg-amber-900/30" },
-    "HTML5": { icon: FileCode2, color: "text-orange-600 dark:text-orange-400", bg: "bg-orange-100 dark:bg-orange-900/30" },
-    "CSS3": { icon: Palette, color: "text-blue-500 dark:text-blue-300", bg: "bg-blue-100 dark:bg-blue-900/30" },
-    "SQL": { icon: Database, color: "text-gray-600 dark:text-gray-400", bg: "bg-gray-100 dark:bg-gray-900/30" },
+    "C": { icon: Code2, color: "text-blue-600", bg: "bg-blue-100" },
+    "C++": { icon: Cpu, color: "text-purple-600", bg: "bg-purple-100" },
+    "Python": { icon: Terminal, color: "text-yellow-600", bg: "bg-yellow-100" },
+    "Java": { icon: Coffee, color: "text-red-600", bg: "bg-red-100" },
+    "JavaScript": { icon: Sparkles, color: "text-amber-600", bg: "bg-amber-100" },
+    "HTML5": { icon: FileCode2, color: "text-orange-600", bg: "bg-orange-100" },
+    "CSS3": { icon: Palette, color: "text-blue-500", bg: "bg-blue-100" },
+    "SQL": { icon: Database, color: "text-gray-600", bg: "bg-gray-100" },
     
     // Frameworks
-    "React.js": { icon: Atom, color: "text-cyan-600 dark:text-cyan-400", bg: "bg-cyan-100 dark:bg-cyan-900/30" },
-    "Node.js": { icon: Circle, color: "text-green-600 dark:text-green-400", bg: "bg-green-100 dark:bg-green-900/30" },
-    "Express.js": { icon: Zap, color: "text-gray-700 dark:text-gray-300", bg: "bg-gray-100 dark:bg-gray-900/30" },
-    "Bootstrap": { icon: Package, color: "text-purple-600 dark:text-purple-400", bg: "bg-purple-100 dark:bg-purple-900/30" },
-    "Tailwind CSS": { icon: Wind, color: "text-teal-600 dark:text-teal-400", bg: "bg-teal-100 dark:bg-teal-900/30" },
+    "React.js": { icon: Atom, color: "text-cyan-600", bg: "bg-cyan-100" },
+    "Node.js": { icon: Circle, color: "text-green-600", bg: "bg-green-100" },
+    "Express.js": { icon: Zap, color: "text-gray-700", bg: "bg-gray-100" },
+    "Bootstrap": { icon: Package, color: "text-purple-600", bg: "bg-purple-100" },
+    "Tailwind CSS": { icon: Wind, color: "text-teal-600", bg: "bg-teal-100" },
     
     // Tools
-    "Git": { icon: GitBranch, color: "text-orange-600 dark:text-orange-400", bg: "bg-orange-100 dark:bg-orange-900/30" },
-    "GitHub": { icon: Github, color: "text-gray-800 dark:text-gray-200", bg: "bg-gray-100 dark:bg-gray-900/30" },
-    "MongoDB": { icon: Leaf, color: "text-green-600 dark:text-green-400", bg: "bg-green-100 dark:bg-green-900/30" },
-    "MySQL": { icon: Fish, color: "text-blue-600 dark:text-blue-400", bg: "bg-blue-100 dark:bg-blue-900/30" },
-    "AWS": { icon: Cloud, color: "text-amber-600 dark:text-amber-400", bg: "bg-amber-100 dark:bg-amber-900/30" },
-    "Docker": { icon: Container, color: "text-blue-500 dark:text-blue-300", bg: "bg-blue-100 dark:bg-blue-900/30" },
-    "VS Code": { icon: FileCode, color: "text-blue-600 dark:text-blue-400", bg: "bg-blue-100 dark:bg-blue-900/30" },
-    "Jupyter Notebook": { icon: Book, color: "text-orange-600 dark:text-orange-400", bg: "bg-orange-100 dark:bg-orange-900/30" },
-    "Arduino IDE": { icon: Wrench, color: "text-teal-600 dark:text-teal-400", bg: "bg-teal-100 dark:bg-teal-900/30" },
-    "MongoDB Compass": { icon: Compass, color: "text-green-600 dark:text-green-400", bg: "bg-green-100 dark:bg-green-900/30" },
+    "Git": { icon: GitBranch, color: "text-orange-600", bg: "bg-orange-100" },
+    "GitHub": { icon: Github, color: "text-gray-800", bg: "bg-gray-100" },
+    "MongoDB": { icon: Leaf, color: "text-green-600", bg: "bg-green-100" },
+    "MySQL": { icon: Fish, color: "text-blue-600", bg: "bg-blue-100" },
+    "AWS": { icon: Cloud, color: "text-amber-600", bg: "bg-amber-100" },
+    "Docker": { icon: Container, color: "text-blue-500", bg: "bg-blue-100" },
+    "VS Code": { icon: FileCode, color: "text-blue-600", bg: "bg-blue-100" },
+    "Jupyter Notebook": { icon: Book, color: "text-orange-600", bg: "bg-orange-100" },
+    "Arduino IDE": { icon: Wrench, color: "text-teal-600", bg: "bg-teal-100" },
+    "MongoDB Compass": { icon: Compass, color: "text-green-600", bg: "bg-green-100" },
     
     // Technologies
-    "REST APIs": { icon: Plug, color: "text-indigo-600 dark:text-indigo-400", bg: "bg-indigo-100 dark:bg-indigo-900/30" },
-    "CI/CD": { icon: RefreshCw, color: "text-purple-600 dark:text-purple-400", bg: "bg-purple-100 dark:bg-purple-900/30" },
-    "Cloud Deployment": { icon: CloudUpload, color: "text-sky-600 dark:text-sky-400", bg: "bg-sky-100 dark:bg-sky-900/30" },
-    "Testing/Unit Testing": { icon: TestTube, color: "text-pink-600 dark:text-pink-400", bg: "bg-pink-100 dark:bg-pink-900/30" },
-    "Linux/Bash": { icon: Monitor, color: "text-gray-700 dark:text-gray-300", bg: "bg-gray-100 dark:bg-gray-900/30" },
-    "Object-Oriented Programming": { icon: Target, color: "text-red-600 dark:text-red-400", bg: "bg-red-100 dark:bg-red-900/30" },
-    "Operating Systems": { icon: HardDrive, color: "text-slate-600 dark:text-slate-400", bg: "bg-slate-100 dark:bg-slate-900/30" },
-    "Computer Networking": { icon: Network, color: "text-blue-600 dark:text-blue-400", bg: "bg-blue-100 dark:bg-blue-900/30" },
-    "DBMS": { icon: BarChart3, color: "text-emerald-600 dark:text-emerald-400", bg: "bg-emerald-100 dark:bg-emerald-900/30" },
-    "Data Structures": { icon: Library, color: "text-violet-600 dark:text-violet-400", bg: "bg-violet-100 dark:bg-violet-900/30" },
-    "Algorithms": { icon: Calculator, color: "text-fuchsia-600 dark:text-fuchsia-400", bg: "bg-fuchsia-100 dark:bg-fuchsia-900/30" },
+    "REST APIs": { icon: Plug, color: "text-indigo-600", bg: "bg-indigo-100" },
+    "CI/CD": { icon: RefreshCw, color: "text-purple-600", bg: "bg-purple-100" },
+    "Cloud Deployment": { icon: CloudUpload, color: "text-sky-600", bg: "bg-sky-100" },
+    "Testing/Unit Testing": { icon: TestTube, color: "text-pink-600", bg: "bg-pink-100" },
+    "Linux/Bash": { icon: Monitor, color: "text-gray-700", bg: "bg-gray-100" },
+    "Object-Oriented Programming": { icon: Target, color: "text-red-600", bg: "bg-red-100" },
+    "Operating Systems": { icon: HardDrive, color: "text-slate-600", bg: "bg-slate-100" },
+    "Computer Networking": { icon: Network, color: "text-blue-600", bg: "bg-blue-100" },
+    "DBMS": { icon: BarChart3, color: "text-emerald-600", bg: "bg-emerald-100" },
+    "Data Structures": { icon: Library, color: "text-violet-600", bg: "bg-violet-100" },
+    "Algorithms": { icon: Calculator, color: "text-fuchsia-600", bg: "bg-fuchsia-100" },
   };
 
   const SkillCard = ({ name, icon }) => {
-    const iconData = iconMap[name] || { icon: Code2, color: "text-gray-600 dark:text-gray-400", bg: "bg-gray-100 dark:bg-gray-900/30" };
+    const iconData = iconMap[name] || { icon: Code2, color: "text-gray-600", bg: "bg-gray-100" };
     const IconComponent = iconData.icon;
     
     return (
@@ -68,14 +68,14 @@ const Skills = () => {
         <div className={`p-3 rounded-xl ${iconData.bg} group-hover:scale-110 transition-transform duration-300`}>
           <IconComponent className={`w-8 h-8 ${iconData.color}`} />
         </div>
-        <p className="font-semibold text-gray-800 dark:text-gray-200 text-sm">{name}</p>
+        <p className="font-semibold text-gray-800 text-sm">{name}</p>
       </div>
     );
   };
 
   const SkillCategory = ({ title, skillList }) => (
     <div className="space-y-4">
-      <h3 className="text-2xl font-bold text-gray-800 dark:text-white mb-6">
+      <h3 className="text-2xl font-bold text-gray-800 mb-6">
         {title}
       </h3>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -89,7 +89,7 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="section-container bg-gray-50 dark:bg-gray-800"
+      className="section-container bg-gray-50"
     >
       <div ref={ref}>
         <h2 className="section-title">

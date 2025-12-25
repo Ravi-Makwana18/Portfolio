@@ -97,7 +97,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="section-container bg-gray-50 dark:bg-gray-800"
+      className="section-container bg-gray-50"
     >
       <motion.div
         ref={ref}
@@ -113,25 +113,25 @@ const Contact = () => {
           {/* Contact Information */}
           <motion.div variants={itemVariants} className="space-y-8">
             <div>
-              <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
+              <h3 className="text-2xl font-bold text-gray-900 mb-4">
                 Let's Connect
               </h3>
-              <p className="text-gray-600 dark:text-gray-400 text-lg leading-relaxed">
+              <p className="text-gray-600 text-lg leading-relaxed">
                 I'm always open to discussing new projects, creative ideas, or
                 opportunities to be part of your vision. Feel free to reach out!
               </p>
             </div>
 
             <div className="space-y-4">
-              <div className="flex items-center gap-4 p-4 bg-white dark:bg-gray-900 rounded-lg shadow">
-                <div className="p-3 bg-primary-100 dark:bg-primary-900 rounded-full">
-                  <Mail className="w-6 h-6 text-primary-600 dark:text-primary-400" />
+              <div className="flex items-center gap-4 p-4 bg-white rounded-lg shadow">
+                <div className="p-3 bg-primary-100 rounded-full">
+                  <Mail className="w-6 h-6 text-primary-600" />
                 </div>
                 <div>
-                  <p className="text-sm text-gray-500 dark:text-gray-400">Email</p>
+                  <p className="text-sm text-gray-500">Email</p>
                   <a
                     href={`mailto:${personalInfo.email}`}
-                    className="text-gray-900 dark:text-white hover:text-primary-600 dark:hover:text-primary-400 transition-colors"
+                    className="text-gray-900 hover:text-primary-600 transition-colors"
                   >
                     {personalInfo.email}
                   </a>
@@ -139,25 +139,25 @@ const Contact = () => {
               </div>
 
               {personalInfo.phone && (
-                <div className="flex items-center gap-4 p-4 bg-white dark:bg-gray-900 rounded-lg shadow">
-                  <div className="p-3 bg-primary-100 dark:bg-primary-900 rounded-full">
-                    <Phone className="w-6 h-6 text-primary-600 dark:text-primary-400" />
+                <div className="flex items-center gap-4 p-4 bg-white rounded-lg shadow">
+                  <div className="p-3 bg-primary-100 rounded-full">
+                    <Phone className="w-6 h-6 text-primary-600" />
                   </div>
                   <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Phone</p>
-                    <p className="text-gray-900 dark:text-white">{personalInfo.phone}</p>
+                    <p className="text-sm text-gray-500">Phone</p>
+                    <p className="text-gray-900">{personalInfo.phone}</p>
                   </div>
                 </div>
               )}
 
               {personalInfo.location && (
-                <div className="flex items-center gap-4 p-4 bg-white dark:bg-gray-900 rounded-lg shadow">
-                  <div className="p-3 bg-primary-100 dark:bg-primary-900 rounded-full">
-                    <MapPin className="w-6 h-6 text-primary-600 dark:text-primary-400" />
+                <div className="flex items-center gap-4 p-4 bg-white rounded-lg shadow">
+                  <div className="p-3 bg-primary-100 rounded-full">
+                    <MapPin className="w-6 h-6 text-primary-600" />
                   </div>
                   <div>
-                    <p className="text-sm text-gray-500 dark:text-gray-400">Location</p>
-                    <p className="text-gray-900 dark:text-white">{personalInfo.location}</p>
+                    <p className="text-sm text-gray-500">Location</p>
+                    <p className="text-gray-900">{personalInfo.location}</p>
                   </div>
                 </div>
               )}
@@ -165,7 +165,7 @@ const Contact = () => {
 
             {/* Social Links */}
             <div>
-              <h4 className="text-lg font-semibold text-gray-900 dark:text-white mb-4">
+              <h4 className="text-lg font-semibold text-gray-900 mb-4">
                 Connect on Social Media
               </h4>
               <div className="flex gap-4">
@@ -177,7 +177,7 @@ const Contact = () => {
                     Mail;
                   
                   const iconColor = 
-                    social.icon === 'Github' ? 'text-gray-900 dark:text-white' :
+                    social.icon === 'Github' ? 'text-gray-900' :
                     social.icon === 'Linkedin' ? 'text-blue-600' :
                     social.icon === 'Instagram' ? 'text-pink-600' :
                     'text-red-500';
@@ -188,7 +188,7 @@ const Contact = () => {
                       href={social.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="p-3 bg-white dark:bg-gray-900 rounded-lg shadow hover:shadow-lg transform hover:scale-110 transition-all duration-300"
+                      className="p-3 bg-white rounded-lg shadow hover:shadow-lg transform hover:scale-110 transition-all duration-300"
                       aria-label={social.name}
                     >
                       <IconComponent className={`w-6 h-6 ${iconColor}`} />
@@ -205,7 +205,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="name"
-                  className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
+                  className="block text-sm font-medium text-gray-700 mb-2"
                 >
                   Your Name *
                 </label>
@@ -216,7 +216,7 @@ const Contact = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white text-gray-900"
                   placeholder="John Doe"
                 />
               </div>
@@ -224,7 +224,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="email"
-                  className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
+                  className="block text-sm font-medium text-gray-700 mb-2"
                 >
                   Your Email *
                 </label>
@@ -235,7 +235,7 @@ const Contact = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white text-gray-900"
                   placeholder="john@example.com"
                 />
               </div>
@@ -243,7 +243,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="subject"
-                  className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
+                  className="block text-sm font-medium text-gray-700 mb-2"
                 >
                   Subject *
                 </label>
@@ -254,7 +254,7 @@ const Contact = () => {
                   value={formData.subject}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white text-gray-900"
                   placeholder="Project Inquiry"
                 />
               </div>
@@ -262,7 +262,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="message"
-                  className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2"
+                  className="block text-sm font-medium text-gray-700 mb-2"
                 >
                   Message *
                 </label>
@@ -273,7 +273,7 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   rows="5"
-                  className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white dark:bg-gray-700 text-gray-900 dark:text-white resize-none"
+                  className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-600 focus:border-transparent bg-white text-gray-900 resize-none"
                   placeholder="Your message here..."
                 />
               </div>
@@ -285,8 +285,8 @@ const Contact = () => {
                   animate={{ opacity: 1, y: 0 }}
                   className={`p-4 rounded-lg flex items-start gap-3 ${
                     status.type === 'success'
-                      ? 'bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200'
-                      : 'bg-red-100 dark:bg-red-900 text-red-800 dark:text-red-200'
+                      ? 'bg-green-100 text-green-800'
+                      : 'bg-red-100 text-red-800'
                   }`}
                 >
                   {status.type === 'success' ? (

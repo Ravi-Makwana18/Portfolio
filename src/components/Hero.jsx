@@ -73,7 +73,7 @@ const Hero = () => {
   return (
     <section
       id="hero"
-      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 to-blue-100 dark:from-gray-900 dark:to-gray-800 pt-16"
+      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary-50 to-blue-100 pt-16"
     >
       <div className="section-container text-center">
         <motion.div
@@ -87,7 +87,7 @@ const Hero = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2 }}
-            className="text-lg sm:text-xl text-primary-600 dark:text-primary-400 font-medium"
+            className="text-lg sm:text-xl text-primary-600 font-medium"
           >
             <p>Hi, {greeting}</p>
             <p className="mt-2">I'm</p>
@@ -98,7 +98,7 @@ const Hero = () => {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.3 }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900 dark:text-white"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-gray-900"
             style={{ fontFamily: '"Bona Nova SC", serif' }}
           >
             {personalInfo.name}
@@ -109,10 +109,10 @@ const Hero = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
-            className="flex items-center justify-center gap-3 text-xl sm:text-2xl md:text-3xl text-gray-700 dark:text-gray-300 min-h-[3rem]"
+            className="flex items-center justify-center gap-3 text-xl sm:text-2xl md:text-3xl text-gray-700 min-h-[3rem]"
             style={{ fontFamily: '"Jersey 10", sans-serif', fontWeight: 400 }}
           >
-            <CurrentIcon className="w-8 h-8 sm:w-10 sm:h-10 text-primary-600 dark:text-primary-400" />
+            <CurrentIcon className="w-8 h-8 sm:w-10 sm:h-10 text-primary-600" />
             <span>
               {displayedText}
               <span className="animate-pulse">|</span>
@@ -124,7 +124,7 @@ const Hero = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5 }}
-            className="text-lg sm:text-xl text-gray-600 dark:text-gray-400 max-w-3xl mx-auto"
+            className="text-lg sm:text-xl text-gray-600 max-w-3xl mx-auto"
           >
             {personalInfo.headline}
           </motion.p>
@@ -159,23 +159,23 @@ const Hero = () => {
               href={personalInfo.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-3 bg-white dark:bg-gray-800 rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300"
+              className="p-3 bg-white rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300"
               aria-label="GitHub"
             >
-              <Github className="w-6 h-6 text-gray-700 dark:text-gray-300" />
+              <Github className="w-6 h-6 text-gray-700" />
             </a>
             <a
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-3 bg-white dark:bg-gray-800 rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300"
+              className="p-3 bg-white rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300"
               aria-label="LinkedIn"
             >
               <Linkedin className="w-6 h-6 text-blue-600" />
             </a>
             <a
               href="mailto:ravimakwana8205@gmail.com"
-              className="p-3 bg-white dark:bg-gray-800 rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300 cursor-pointer"
+              className="p-3 bg-white rounded-full shadow-lg hover:shadow-xl transform hover:scale-110 transition-all duration-300 cursor-pointer"
               aria-label="Email"
               onClick={(e) => {
                 e.preventDefault();
@@ -193,11 +193,11 @@ const Hero = () => {
             transition={{ delay: 0.8, repeat: Infinity, duration: 1.5 }}
             className="mt-12"
           >
-            <div className="w-6 h-10 border-2 border-gray-400 dark:border-gray-600 rounded-full mx-auto flex justify-center">
+            <div className="w-6 h-10 border-2 border-gray-400 rounded-full mx-auto flex justify-center">
               <motion.div
                 animate={{ y: [0, 12, 0] }}
                 transition={{ repeat: Infinity, duration: 1.5 }}
-                className="w-1.5 h-1.5 bg-gray-400 dark:bg-gray-600 rounded-full mt-2"
+                className="w-1.5 h-1.5 bg-gray-400 rounded-full mt-2"
               />
             </div>
           </motion.div>

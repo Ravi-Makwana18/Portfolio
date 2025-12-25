@@ -1,4 +1,3 @@
-import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -11,9 +10,8 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <ThemeProvider>
-      <div className="min-h-screen">
-        <Navbar />
+    <div className="min-h-screen bg-white text-gray-900">
+      <Navbar />
         <main>
           <Hero />
           <About />
@@ -25,7 +23,6 @@ function App() {
         </main>
         <Footer />
       </div>
-    </ThemeProvider>
   );
 }
 

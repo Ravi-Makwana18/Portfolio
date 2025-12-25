@@ -1,13 +1,11 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-scroll';
-import { Menu, X, Moon, Sun } from 'lucide-react';
-import { useTheme } from '../context/ThemeContext';
+import { Menu, X } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const { isDark, toggleTheme } = useTheme();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -31,7 +29,7 @@ const Navbar = () => {
     <nav
       className={`fixed w-full z-50 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/80 dark:bg-gray-900/80 backdrop-blur-md shadow-lg'
+          ? 'bg-white/80 backdrop-blur-md shadow-lg'
           : 'bg-transparent'
       }`}
     >
@@ -53,7 +51,7 @@ const Navbar = () => {
                 e.target.nextElementSibling.style.display = 'block';
               }}
             />
-            <span className="text-2xl font-bold text-primary-600 dark:text-primary-400" style={{ display: 'none' }}>
+            <span className="text-2xl font-bold text-primary-600" style={{ display: 'none' }}>
               RM
             </span>
           </motion.div>
@@ -73,8 +71,8 @@ const Navbar = () => {
                   smooth={true}
                   offset={-70}
                   duration={500}
-                  className="cursor-pointer text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors font-medium relative group"
-                  activeClass="text-primary-600 dark:text-primary-400"
+                  className="cursor-pointer text-gray-700 hover:text-primary-600 transition-colors font-medium relative group"
+                  activeClass="text-primary-600"
                 >
                   {link.name}
                   <span className="absolute -bottom-1 left-1/2 w-0 h-0.5 bg-[#a987ed] transition-all duration-300 group-hover:w-full group-hover:left-0"></span>
@@ -87,7 +85,7 @@ const Navbar = () => {
           <div className="md:hidden flex items-center">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors"
+              className="p-2 rounded-lg hover:bg-gray-200 transition-colors"
               aria-label="Toggle menu"
             >
               {isOpen ? (
@@ -106,7 +104,7 @@ const Navbar = () => {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
-          className="md:hidden bg-white dark:bg-gray-800 shadow-lg"
+          className="md:hidden bg-white shadow-lg"
         >
           <div className="px-4 py-4 space-y-3">
             {navLinks.map((link) => (
@@ -117,8 +115,8 @@ const Navbar = () => {
                 smooth={true}
                 offset={-70}
                 duration={500}
-                className="block py-2 text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 transition-colors cursor-pointer"
-                activeClass="text-primary-600 dark:text-primary-400"
+                className="block py-2 text-gray-700 hover:text-primary-600 transition-colors cursor-pointer"
+                activeClass="text-primary-600"
                 onClick={() => setIsOpen(false)}
               >
                 {link.name}

@@ -25,7 +25,7 @@ const About = () => {
   };
 
   return (
-    <section id="about" className="section-container bg-white dark:bg-gray-900">
+    <section id="about" className="section-container bg-white">
       <motion.div
         ref={ref}
         variants={containerVariants}
@@ -39,7 +39,7 @@ const About = () => {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           {/* Description */}
           <motion.div variants={itemVariants} className="space-y-6">
-            <p className="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+            <p className="text-lg text-gray-600 leading-relaxed">
               {about.description}
             </p>
 
@@ -47,11 +47,11 @@ const About = () => {
               {about.highlights.map((highlight, index) => {
                 // Different icon for each highlight
                 const icons = [
-                  <Settings className="w-6 h-6 text-primary-600 dark:text-primary-400 flex-shrink-0 mt-1" />,
-                  <Database className="w-6 h-6 text-amber-600 dark:text-amber-400 flex-shrink-0 mt-1" />,
-                  <Plug className="w-6 h-6 text-purple-600 dark:text-purple-400 flex-shrink-0 mt-1" />,
-                  <Smartphone className="w-6 h-6 text-green-600 dark:text-green-400 flex-shrink-0 mt-1" />,
-                  <Cloud className="w-6 h-6 text-pink-600 dark:text-pink-400 flex-shrink-0 mt-1" />,
+                  <Settings className="w-6 h-6 text-primary-600 flex-shrink-0 mt-1" />,
+                  <Database className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />,
+                  <Plug className="w-6 h-6 text-purple-600 flex-shrink-0 mt-1" />,
+                  <Smartphone className="w-6 h-6 text-green-600 flex-shrink-0 mt-1" />,
+                  <Cloud className="w-6 h-6 text-pink-600 flex-shrink-0 mt-1" />,
                 ];
                 
                 return (
@@ -63,7 +63,7 @@ const About = () => {
                     <div className="transition-transform duration-300 group-hover:scale-110 group-hover:rotate-12">
                       {icons[index % icons.length]}
                     </div>
-                    <p className="text-gray-700 dark:text-gray-300">{highlight}</p>
+                    <p className="text-gray-700">{highlight}</p>
                   </motion.div>
                 );
               })}
@@ -77,7 +77,7 @@ const About = () => {
           >
             <div className="relative w-full max-w-md mx-auto">
               {/* Main image container with border and shadow */}
-              <div className="relative aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-gray-800">
+              <div className="relative aspect-square rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <img 
                   src="/profile.jpg" 
                   alt="Ravi Makwana" 
@@ -104,8 +104,8 @@ const About = () => {
             </div>
             
             {/* Decorative floating elements */}
-            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-blue-300 dark:bg-blue-700 rounded-full opacity-20 blur-2xl animate-pulse"></div>
-            <div className="absolute -top-4 -left-4 w-24 h-24 bg-purple-300 dark:bg-purple-700 rounded-full opacity-20 blur-2xl animate-pulse" style={{ animationDelay: '1s' }}></div>
+            <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-blue-300 rounded-full opacity-20 blur-2xl animate-pulse"></div>
+            <div className="absolute -top-4 -left-4 w-24 h-24 bg-purple-300 rounded-full opacity-20 blur-2xl animate-pulse" style={{ animationDelay: '1s' }}></div>
           </motion.div>
         </div>
       </motion.div>

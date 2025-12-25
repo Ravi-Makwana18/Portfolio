@@ -92,24 +92,5 @@
     box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
     transform: translateY(-0.5rem);
   }
-  
-  /* Dark mode styles using class strategy */
-  .dark .section-title {
-    color: #000000;
-  }
-  
-  .dark .btn-secondary {
-    color: #38bdf8;
-    border-color: #38bdf8;
-  }
-  
-  .dark .btn-secondary:hover {
-    background-color: #0284c7;
-    color: white;
-  }
-  
-  .dark .card {
-    background-color: white;
-  }
 }
 
