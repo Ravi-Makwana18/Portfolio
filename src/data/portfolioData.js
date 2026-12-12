@@ -1,6 +1,6 @@
 export const personalInfo = {
   name: "Ravi Makwana",
-  role: "Software Engineer | Data Engineer | Web Developer",
+  role: "Software Engineer | Cloud Engineer | Data Engineer",
   headline: "Building scalable solutions with modern technologies",
   email: "ravimakwana8205@gmail.com",
   phone: "+91 6353728205",
@@ -11,50 +11,65 @@ export const personalInfo = {
 };
 
 export const about = {
-  description: `I am a Computer Science engineering student with strong proficiency in full-stack web development using the MERN stack. I have experience building scalable web applications, developing RESTful APIs, and optimizing performance. I maintain a solid foundation in Data Structures & Algorithms and focus on delivering reliable, maintainable software solutions.`,
+  description: `B.Tech CSE graduate from Nirma University with strong DSA, problem-solving, and MERN full-stack experience. Currently a Research Intern at CloudThat focusing on Python, Data Engineering, AWS, Big Data, and AI/ML & Generative AI—passionate about building scalable, data-driven software solutions.`,
   highlights: [
-    "Full-stack web development using MERN stack",
-    "Database design, management, and optimization",
-    "RESTful API development and system integration",
-    "Building responsive, user-focused web interfaces",
-    "Deployment, CI/CD, and version control with Git",
+    "Data Engineering & Big Data: ETL/ELT pipelines, Data Lakes, Data Warehousing, PySpark & Apache Kafka",
+    "AWS Cloud & Python: Amazon S3, AWS Glue, Redshift, Athena, Kinesis, Pandas & NumPy",
+    "Full-Stack MERN Development: Scalable React.js, Node.js, Express.js & MongoDB applications",
+    "Problem Solving & DSA: Codeforces Specialist (Max Rating 1484) & CodeChef 3-Star (Max Rating 1615)",
+    "AI, ML & Generative AI fundamentals paired with Docker, CI/CD, Git & Linux",
   ],
 };
 
 export const skills = {
   languages: [
+    { name: "C", icon: "⚡" },
     { name: "C++", icon: "⚡" },
     { name: "Python", icon: "🐍" },
-    { name: "Java", icon: "☕" },
     { name: "JavaScript", icon: "🟨" },
-    { name: "HTML5", icon: "🌐" },
-    { name: "CSS3", icon: "🎨" },
     { name: "SQL", icon: "🗃️" },
   ],
-  frameworks: [
+  dataEngineering: [
+    { name: "Apache Spark", icon: "✨" },
+    { name: "PySpark", icon: "🔥" },
+    { name: "Apache Kafka", icon: "📡" },
+    { name: "ETL/ELT", icon: "🔄" },
+    { name: "Data Warehousing", icon: "🏛️" },
+    { name: "Data Lakes", icon: "🌊" },
+  ],
+  cloud: [
+    { name: "AWS", icon: "☁️" },
+    { name: "Amazon S3", icon: "🪣" },
+    { name: "AWS Glue", icon: "🧩" },
+    { name: "Amazon Athena", icon: "🔍" },
+    { name: "Amazon Redshift", icon: "📊" },
+    { name: "Amazon Kinesis", icon: "⚡" },
+  ],
+  ai: [
+    { name: "Artificial Intelligence", icon: "🤖" },
+    { name: "Machine Learning", icon: "🧠" },
+    { name: "Generative AI", icon: "✨" },
+    { name: "Pandas & NumPy", icon: "🐼" },
+  ],
+  web: [
     { name: "React.js", icon: "⚛️" },
     { name: "Node.js", icon: "🟢" },
     { name: "Express.js", icon: "🚂" },
+    { name: "MongoDB", icon: "🍃" },
+    { name: "HTML5", icon: "🌐" },
+    { name: "CSS3", icon: "🎨" },
     { name: "Tailwind CSS", icon: "💨" },
   ],
   tools: [
     { name: "Git", icon: "🔀" },
     { name: "GitHub", icon: "🐙" },
-    { name: "MongoDB", icon: "🍃" },
-    { name: "MySQL", icon: "🐬" },
-    { name: "AWS", icon: "☁️" },
+    { name: "REST APIs", icon: "🔌" },
+    { name: "CI/CD", icon: "🔄" },
+    { name: "Docker", icon: "🐳" },
+    { name: "Linux/Bash", icon: "🐧" },
     { name: "VS Code", icon: "💻" },
     { name: "Jupyter Notebook", icon: "📓" },
-  ],
-  technologies: [
-    { name: "REST APIs", icon: "🔌" },
-    { name: "Linux/Bash", icon: "🐧" },
-    { name: "Object-Oriented Programming", icon: "🎯" },
-    { name: "Operating Systems", icon: "💾" },
-    { name: "Computer Networking", icon: "🌐" },
-    { name: "DBMS", icon: "📊" },
-    { name: "Data Structures", icon: "📚" },
-    { name: "Algorithms", icon: "🧮" },
+    { name: "MongoDB Compass/Atlas", icon: "🧭" },
   ],
 };
 
@@ -62,9 +77,10 @@ export const projects = [
   {
     id: 1,
     title: "Ethos Bank - Banking System",
+    category: "Full-Stack MERN",
     description: "Full-stack banking application with secure authentication, real-time transaction management, and comprehensive database handling for 100+ records.",
     techStack: ["MongoDB", "Express.js", "React.js", "Node.js", "Tailwind CSS"],
-    image: "/projects/ethos-bank.jpg", // Add actual image to public/projects folder
+    image: "/ethos-bank-1.png",
     features: [
       "Secure OTP verification for user authentication",
       "Real-time transaction processing and updates",
@@ -74,43 +90,21 @@ export const projects = [
     liveLink: "https://ethosbank.vercel.app/",
     githubLink: "",
     screenshots: [
-      "/projects/ethos-bank-1.jpg",
-      "/projects/ethos-bank-2.jpg",
-      "/projects/ethos-bank-3.jpg",
-      "/projects/ethos-bank-4.jpg",
-      "/projects/ethos-bank-5.jpg",
-      "/projects/ethos-bank-6.jpg",
-    ],
-  },
-  {
-    id: 2,
-    title: "Digital School Platform",
-    description: "Role-based educational management system for admins, teachers, and students with comprehensive modules for academic management.",
-    techStack: ["MongoDB", "Express.js", "React.js", "Node.js"],
-    image: "/projects/digital-school.jpg",
-    features: [
-      "Secure role-based access control",
-      "Student progress tracking and attendance",
-      "Teacher performance management",
-      "Admin dashboard for comprehensive oversight",
-    ],
-    liveLink: "https://digital-school-platform-7z5x.vercel.app/",
-    githubLink: "https://github.com/Ravi-Makwana18/Digital-School-Platform",
-    screenshots: [
-      "/projects/digital-school-1.jpg",
-      "/projects/digital-school-2.jpg",
-      "/projects/digital-school-3.jpg",
-      "/projects/digital-school-4.jpg",
-      "/projects/digital-school-5.jpg",
-      "/projects/digital-school-6.jpg",
+      "/ethos-bank-1.png",
+      "/ethos-bank-2.png",
+      "/ethos-bank-3.png",
+      "/ethos-bank-4.png",
+      "/ethos-bank-5.png",
+      "/ethos-bank-6.png",
     ],
   },
   {
     id: 3,
     title: "Memory-Craft",
+    category: "OS Visualization",
     description: "Interactive visualization tool for memory allocation algorithms including First Fit, Next Fit, Best Fit, and Worst Fit.",
     techStack: ["React.js", "JavaScript", "CSS3"],
-    image: "/projects/memory-craft.jpg",
+    image: "/memory-craft-1.png",
     features: [
       "Real-time algorithm visualization",
       "Support for multiple allocation strategies",
@@ -120,20 +114,19 @@ export const projects = [
     liveLink: "https://memory-craft-pink.vercel.app/",
     githubLink: "https://github.com/Ravi-Makwana18/Memory-Craft",
     screenshots: [
-      "/projects/memory-craft-1.jpg",
-      "/projects/memory-craft-2.jpg",
-      "/projects/memory-craft-3.jpg",
-      "/projects/memory-craft-4.jpg",
-      "/projects/memory-craft-5.jpg",
-      "/projects/memory-craft-6.jpg",
+      "/memory-craft-1.png",
+      "/memory-craft-2.png",
+      "/memory-craft-3.png",
+      "/memory-craft-4.png",
     ],
   },
   {
     id: 4,
     title: "Typing Blitz Arena",
+    category: "Web App",
     description: "Web-based typing speed test application with dynamic word selection and real-time performance tracking.",
     techStack: ["HTML5", "CSS3", "JavaScript", "MongoDB"],
-    image: "/projects/typing-blitz.jpg",
+    image: "/typing-blitz-1.png",
     features: [
       "Dynamic word selection (basic/hard modes)",
       "Real-time score display (30s/60s modes)",
@@ -143,17 +136,21 @@ export const projects = [
     liveLink: "https://typing-blitz-arena.vercel.app/",
     githubLink: "https://github.com/Ravi-Makwana18/Typing-Blitz-Arena",
     screenshots: [
-      "/projects/typing-blitz-1.jpg",
-      "/projects/typing-blitz-2.jpg",
-      "/projects/typing-blitz-3.jpg",
+      "/typing-blitz-1.png",
+      "/typing-blitz-2.png",
+      "/typing-blitz-3.png",
+      "/typing-blitz-4.png",
+      "/typing-blitz-5.png",
+      "/typing-blitz-6.png",
     ],
   },
   {
     id: 5,
     title: "Arduino Snake Game",
+    category: "Embedded · C++",
     description: "Embedded Snake game on Arduino UNO with LED matrix display and real-time score tracking on 16x2 LCD.",
     techStack: ["C++", "Arduino UNO"],
-    image: "/projects/snake-game.jpg",
+    image: "/snake-game-1.png",
     features: [
       "LED matrix game graphics",
       "Button-based intuitive controls",
@@ -162,43 +159,68 @@ export const projects = [
     ],
     liveLink: "",
     githubLink: "https://github.com/Ravi-Makwana18/Snake-Game",
-    screenshots: [
-      "/projects/snake-game-1.jpg",
-      "/projects/snake-game-2.jpg",
-    ],
+    screenshots: ["/snake-game-1.png"],
   },
 ];
 
 export const experience = [
   {
     id: 1,
-    role: "Full Stack Developer Intern",
-    company: "IT Hub Software Solutions",
-    duration: "May 2025 - June 2025",
+    role: "Research Intern",
+    company: "CloudThat",
+    duration: "July 2026 – Present",
     location: "India",
     description: [
-      "Developed and optimized full-stack web modules using MongoDB, Express.js, React.js, and Node.js, enhancing data consistency and scalability",
-      "Designed and integrated RESTful APIs for real-time communication between frontend and backend, improving response speed by 25%",
-      "Built interactive and responsive UI components in React.js, improving frontend performance and usability",
-      "Assisted in deployment, Git-based version control, and debugging of production builds, gaining hands-on DevOps experience",
+      "Developing Python programming and data processing skills, with exposure to Pandas, NumPy, and data manipulation.",
+      "Learning Data Engineering concepts, including ETL/ELT pipelines, Data Lakes, Data Warehousing, and Medallion Architecture.",
+      "Studying AWS services for data engineering, including Amazon S3, AWS Glue, Amazon Redshift, Amazon Kinesis, and Amazon Athena.",
+      "Exploring Apache Spark, PySpark, and Kafka for distributed data processing and real-time data streaming, along with fundamentals of AI, ML, and Generative AI.",
     ],
-    technologies: ["MongoDB", "Express.js", "React.js", "Node.js", "RESTful APIs", "Git"],
+    technologies: [
+      "Python",
+      "Pandas & NumPy",
+      "ETL/ELT & Data Lakes",
+      "AWS (S3, Glue, Redshift, Kinesis, Athena)",
+      "Apache Spark & PySpark",
+      "Apache Kafka",
+      "AI / ML & GenAI",
+    ],
   },
 ];
 
 export const education = [
   {
     id: 1,
-    degree: "Bachelor of Technology in Computer Science",
+    degree: "Bachelor of Technology in Computer Science and Engineering",
     institution: "Institute of Technology, Nirma University",
-    duration: "Sep 2022 - July 2026",
+    duration: "September 2022 – July 2026",
     location: "Ahmedabad, Gujarat",
-    grade: "CGPA: 7.98/10.0",
+    grade: "Grade: 7.98 / 10.0",
     highlights: [
-      "Relevant coursework: Operating System, Object Oriented Programming, Computer Network, Data Structures, Algorithms, Database Management, Web Technologies",
-      "Strong foundation in software development and engineering principles",
-      "Hands-on experience with modern programming languages and frameworks",
+      "Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Object-Oriented Programming, Software Project Management, Full Stack Web Development",
+      "Strong foundation in software engineering, problem-solving, and data-driven system design",
     ],
+  },
+];
+
+export const achievements = [
+  {
+    id: 1,
+    title: "Codeforces Specialist",
+    metric: "Max Rating 1484",
+    detail: "Top 10% · Rank 246 / 15K+",
+  },
+  {
+    id: 2,
+    title: "CodeChef 3-Star",
+    metric: "Max Rating 1615",
+    detail: "Rank 369 / 4K+ (Starters 150)",
+  },
+  {
+    id: 3,
+    title: "Codeforces Div. 2",
+    metric: "Global Rank 1512",
+    detail: "Among 7K+ in Round 977",
   },
 ];
 

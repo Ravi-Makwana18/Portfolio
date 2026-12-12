@@ -10,14 +10,14 @@ import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="min-h-screen bg-white text-gray-900">
+    <div className="min-h-screen bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors duration-300">
       <Navbar />
         <main>
           <Hero />
           <About />
+          <Experience />
           <Skills />
           <Projects />
-          <Experience />
           <Education />
           <Contact />
         </main>

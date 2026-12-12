@@ -1,4 +1,18 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-primary-50: #eef2ff;
+  --color-primary-100: #e0e7ff;
+  --color-primary-200: #c7d2fe;
+  --color-primary-300: #a5b4fc;
+  --color-primary-400: #818cf8;
+  --color-primary-500: #6366f1;
+  --color-primary-600: #4f46e5;
+  --color-primary-700: #4338ca;
+  --color-primary-800: #3730a3;
+  --color-primary-900: #312e81;
+}
 
 @layer base {
   html {
@@ -6,6 +20,24 @@
   }
   
   body {
+    font-family: 'Libre Baskerville', Georgia, serif;
+  }
+
+  section h2 {
+    font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  section h2::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 0.25rem;
+    margin: 0.625rem auto 0;
+    border-radius: 9999px;
+    background: linear-gradient(to right, var(--color-primary-600), #0ea5e9);
+  }
+
+  :where(nav, button, input, textarea, label, h3, h4, span[class*="rounded-"]) {
     font-family: 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
 }
@@ -41,7 +73,7 @@
     font-weight: 700;
     text-align: center;
     margin-bottom: 3rem;
-    color: #000000;
+    color: #0f172a;
   }
   
   @media (min-width: 640px) {
@@ -52,33 +84,47 @@
   
   .btn-primary {
     padding: 0.75rem 1.5rem;
-    background-color: #0284c7;
+    background-color: var(--color-primary-600);
     color: white;
     font-weight: 600;
-    border-radius: 0.5rem;
-    transition: all 0.3s;
-    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    border-radius: 0.75rem;
+    transition: all 0.25s ease;
+    box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.25);
   }
   
   .btn-primary:hover {
-    background-color: #0369a1;
-    transform: scale(1.05);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    background-color: var(--color-primary-700);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 20px -4px rgba(79, 70, 229, 0.3);
   }
   
   .btn-secondary {
     padding: 0.75rem 1.5rem;
-    border: 2px solid #0284c7;
-    color: #0284c7;
+    border: 1.5px solid var(--color-primary-600);
+    background-color: rgba(255, 255, 255, 0.8);
+    color: var(--color-primary-600);
     font-weight: 600;
-    border-radius: 0.5rem;
-    transition: all 0.3s;
+    border-radius: 0.75rem;
+    transition: all 0.25s ease;
   }
   
   .btn-secondary:hover {
-    background-color: #0284c7;
+    background-color: var(--color-primary-600);
     color: white;
-    transform: scale(1.05);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.2);
+  }
+
+  .dark .btn-secondary {
+    border-color: var(--color-primary-400);
+    background-color: rgba(15, 23, 42, 0.8);
+    color: var(--color-primary-400);
+  }
+
+  .dark .btn-secondary:hover {
+    background-color: var(--color-primary-500);
+    border-color: var(--color-primary-500);
+    color: white;
   }
   
   .card {
